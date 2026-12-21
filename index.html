@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -6,123 +6,199 @@
   <title>Bamlak Abera</title>
   <style>
     body {
-      max-width: 56rem;
-      text-align: center;
-      margin: 0 auto;
-      padding: 2.5rem 1rem;
-      color: #20252b;
-      font: 17px/1.5 Georgia, "Times New Roman", serif;
+      margin: 0;
+      background: #DEDEDE;
+      color: #000;
+      font: 18px/1.45 "Times New Roman", Times, serif;
     }
 
-    header {
-      padding-bottom: 1rem;
-      border-bottom: 2px solid #263c59;
+    .page { max-width: clamp(720px, 60vw, 1120px); margin: 0 auto; padding: 36px 20px 48px; }
+    a { color: #0000EE; text-decoration: underline; }
+    a:visited { color: #551A8B; }
+    a:hover { color: #0000AA; }
+
+    h1 { font-size: 28px; line-height: 1.15; margin: 0; }
+    h2 { font-size: 24px; line-height: 1.3; margin: 30px 0 10px; }
+    p { margin: 0 0 12px; }
+    .profiles { margin: 4px 0 10px; font-style: italic; }
+    hr { border: 0; border-top: 1px solid #000; margin-top: 18px; }
+
+    .portrait {
+      float: right;
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border: 1px solid #000;
+      margin: 4px 0 10px 20px;
     }
+    .clear { clear: both; }
 
-    p, th, td { text-wrap: balance; }
-    h1, h2, p { margin: 0; }
-    p + p { margin-top: .65rem; }
-    h1, h2 { line-height: 1.2; letter-spacing: -.025em; }
-    h1 { font-size: 2.25rem; }
-    h2 { margin: 1.65rem 0 .75rem; font-size: 1.45rem; }
-
-    nav { margin-top: .4rem; color: #9ba4ad; font-size: 1rem; }
-    nav a:first-child { margin-right: .35rem; }
-    nav a:last-child { margin-left: .35rem; }
-    a { color: #174f96; text-underline-offset: .16em; }
-    a:hover, a:focus-visible { color: #8b2a22; }
+    .experience-heading {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 4px 12px;
+      margin: 30px 0 10px;
+    }
+    .experience-heading h2 { margin: 0; }
+    .experience-heading a { font-size: 15px; }
 
     table {
       width: 100%;
-      border-collapse: collapse;
-      font-size: 1rem;
+      border-collapse: separate;
+      border-spacing: 2px;
+      border: 1px solid #000;
+      font-size: 16px;
       line-height: 1.4;
     }
-
     th, td {
-      border: 1px solid #cbd2dc;
-      padding: .65rem .75rem;
-      text-align: center;
-      vertical-align: middle;
+      border: 1px solid #000;
+      text-align: left;
+      vertical-align: top;
+      padding: 8px 10px;
+    }
+    thead th { background: #C8C8C8; font-size: 15px; padding: 4px 10px; }
+    tbody th { font-weight: normal; font-size: 15px; width: 19%; white-space: nowrap; }
+    .key { margin-left: 1em; font-weight: normal; }
+    ul { margin: 5px 0 0; padding-left: 18px; }
+    li { margin: 0 0 3px; }
+
+    footer {
+      margin-top: 36px;
+      padding-top: 8px;
+      border-top: 1px solid #000;
+      font-size: 14px;
     }
 
-    th { background: #eff3f7; color: #263c59; }
-    th:first-child { width: 27%; }
+    @media (min-width: 1200px) {
+      .page { max-width: min(84vw, 1320px); }
+      main {
+        display: grid;
+        grid-template-columns: 54fr 46fr;
+        column-gap: 6%;
+      }
+      #skills { grid-column: 2; grid-row: 1; }
+      #skills li + li { margin-top: 18px; }
+      #experience { grid-column: 1 / -1; }
+      .experience-heading { margin: 38px 0 16px; }
+      table { font-size: 17px; line-height: 1.5; }
+      thead th { padding: 8px 18px; }
+      tbody th, td { padding: 14px 18px; }
+      td ul { margin-top: 9px; }
+      td li { margin: 0; }
+      td li + li { margin-top: 6px; }
+    }
 
-    @media (max-width: 38rem) {
-      body { padding: 1.4rem .8rem; }
-      h1 { font-size: 2rem; }
-      table { font-size: .9375rem; }
-      th, td { padding: .55rem .3rem; }
-      th:first-child { width: auto; }
+    @media (max-width: 560px) {
+      body { font-size: 17px; }
+      h2 { font-size: 22px; }
+      .page { padding: 28px 16px 40px; }
+      .portrait { width: 104px; height: 104px; margin-left: 14px; }
+      table { font-size: 15px; }
+      th, td, thead th { padding: 7px; }
+      tbody th { width: 25%; white-space: normal; font-size: 14px; }
     }
   </style>
 </head>
 <body>
-  <header>
-    <h1>Bamlak Abera</h1>
-    <nav>
-      <a href="https://github.com/tejex">GitHub</a> |
-      <a href="https://www.linkedin.com/in/bamlak-abera-b1a9a8218/">LinkedIn</a>
-    </nav>
-  </header>
+  <div class="page">
+    <header>
+      <h1>Bamlak Abera</h1>
+      <p class="profiles">
+        <a href="https://github.com/tejex">GitHub</a> |
+        <a href="https://www.linkedin.com/in/bamlak-abera-b1a9a8218/">LinkedIn</a> |
+        <a href="mailto:bamlakabera13@gmail.com">Email</a> |
+        <a href="https://drive.google.com/file/d/1nSp9f_trEA3A8NXiprbwJvj5axirNY9j/view?usp=sharing">View Résumé</a>
+      </p>
+      <hr>
+    </header>
 
-  <h2>About me</h2>
-  <p>Hi, I'm Bamlak. I'm a software engineer in Philadelphia.<br>
-  I'm from Addis Ababa, Ethiopia, and studied computer science at DePauw University.</p>
-  <p>Outside of work, I enjoy basketball and working out.<br>
-  I'm also really interested in financial markets, especially stocks and options.</p>
+    <main>
+      <section id="about">
+        <h2>About me</h2>
+        <!-- Uncomment when photo.jpg is available beside index.html. -->
+        <!-- <img class="portrait" src="photo.jpg" alt="Bamlak Abera"> -->
+        <p>Hi, I'm Bamlak. I'm a software engineer from Addis&nbsp;Ababa, Ethiopia, now based in Philadelphia.
+        I graduated from DePauw University in December 2024 with a bachelor's degree in computer science.</p>
 
-  <h2 id="experience">Experience</h2>
-  <table aria-labelledby="experience">
-    <thead>
-      <tr>
-        <th scope="col">Employer</th>
-        <th scope="col">Role</th>
-        <th scope="col">Dates</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>City of Philadelphia</td>
-        <td>Software Engineer</td>
-        <td>Sep 2026 – present</td>
-      </tr>
-      <tr>
-        <td>Kamsa</td>
-        <td>Software Engineer</td>
-        <td>Feb 2025 – Aug 2026</td>
-      </tr>
-      <tr>
-        <td>Amazon</td>
-        <td>Software Engineer Intern</td>
-        <td>Summers of 2023 and 2024</td>
-      </tr>
-    </tbody>
-  </table>
+        <p>In my spare time, I like to follow financial markets, mainly stocks and the options markets!
+        I also like spending time to learn about AI and keeping up with the latest developments in the field.</p>
 
-  <h2 id="skills">Skills</h2>
-  <table aria-labelledby="skills">
-    <thead>
-      <tr>
-        <th scope="col">Category</th>
-        <th scope="col">Skills</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>Languages</td>
-        <td>TypeScript, JavaScript, Python, Java, SQL, HTML, CSS</td>
-      </tr>
-      <tr>
-        <td>Web development</td>
-        <td>React, Next.js, Node.js, Django, FastAPI, Flask</td>
-      </tr>
-      <tr>
-        <td>Data and tools</td>
-        <td>PostgreSQL, SQL Server, Git, Docker, AWS</td>
-      </tr>
-    </tbody>
-  </table>
+        <p>When I'm not working or keeping up with the latest in tech, I like to stay active by playing basketball and working out.
+        I track all my workouts on my <a href="https://hevy.com/user/teju_5">Hevy</a> profile, would love it if you checked it out!</p>
+        <div class="clear"></div>
+      </section>
+
+      <section id="experience">
+        <div class="experience-heading">
+          <h2 id="experience-title">Experience</h2>
+          <a href="https://drive.google.com/file/d/1nSp9f_trEA3A8NXiprbwJvj5axirNY9j/view?usp=sharing">View Résumé</a>
+        </div>
+        <table border="1" aria-labelledby="experience-title">
+          <thead>
+            <tr>
+              <th scope="col">Dates</th>
+              <th scope="col">Position <span class="key"><b>Employer</b> — <i>Role</i></span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Sep 2026 – present</th>
+              <td>
+                <b>City of Philadelphia</b> — <i>Software Engineer - Apps & Automation</i><br>
+                Philadelphia, PA
+                <ul>
+                  <li>Reduced record lookup time by <strong>60%</strong> by owning the design, architecture, and development of a new public safety records platform using Next.js, TypeScript, Node.js, and SQL Server.</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Feb 2025 – Aug 2026</th>
+              <td>
+                <b>Kamsa</b> — <i>Software Engineer</i><br>
+                Philadelphia, PA
+                <ul>
+                  <li>Reduced database query execution time from <strong>700ms to 400ms</strong> for compensation data reporting by optimizing Django ORM joins, aggregations, and query prefetching.</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">May 2024 – Aug 2024</th>
+              <td>
+                <b>Amazon</b> — <i>Software Development Engineer Intern</i><br>
+                Sunnyvale, CA
+                <ul>
+                  <li><strong>Reduced on-call diagnosis time by 75%</strong> by building an automated Java health-monitoring service for a multithreaded distributed platform.</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Jun 2023 – Aug 2023</th>
+              <td>
+                <b>Amazon</b> — <i>Software Development Engineer Intern</i><br>
+                Bellevue, WA
+                <ul>
+                  <li><strong>Reduced build and load times by 90%</strong> through caching, lazy loading, and frontend performance tuning while implementing dynamic Language Model switching.</li>
+                </ul>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+          <li><strong>Languages</strong> – Python, TypeScript, JavaScript, SQL, HTML, CSS, Java</li>
+          <li><strong>Frameworks &amp; libraries</strong> – React, Next.js, Node.js, Django, FastAPI, Flask, Django REST Framework, Redux</li>
+          <li><strong>Databases &amp; tools</strong> – Microsoft SQL Server, PostgreSQL, Git, Docker, AWS, GitHub Copilot</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <!-- optional: Last updated: Month YYYY -->
+    </footer>
+  </div>
 </body>
 </html>
