@@ -4,23 +4,79 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Bamlak Abera</title>
+  <style>
+    body {
+      max-width: 46rem;
+      margin: 0 auto;
+      padding: 2.5rem 1rem;
+      color: #20252b;
+      font: 17px/1.5 Georgia, "Times New Roman", serif;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: .3rem 1rem;
+      padding-bottom: .7rem;
+      border-bottom: 2px solid #263c59;
+    }
+
+    h1, h2, p { margin: 0; }
+    h1, h2 { line-height: 1.2; letter-spacing: -.025em; }
+    h1 { font-size: 2.25rem; }
+    h2 { margin: 1.5rem 0 .55rem; font-size: 1.45rem; }
+
+    nav { color: #9ba4ad; font-size: 1rem; }
+    nav a:first-child { margin-right: .35rem; }
+    nav a:last-child { margin-left: .35rem; }
+    a { color: #174f96; text-underline-offset: .16em; }
+    a:hover, a:focus-visible { color: #8b2a22; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 1rem;
+      line-height: 1.4;
+    }
+
+    th, td {
+      border: 1px solid #cbd2dc;
+      padding: .42rem .75rem;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th { background: #eff3f7; color: #263c59; }
+    th:first-child { width: 27%; }
+
+    @media (max-width: 38rem) {
+      body { padding: 1.4rem .8rem; }
+      h1 { font-size: 2rem; }
+      table { font-size: .9375rem; }
+      th, td { padding: .35rem; }
+      th:first-child { width: auto; }
+    }
+  </style>
 </head>
 <body>
-  <h1>Bamlak Abera</h1>
-  <p>
-    <a href="https://github.com/tejex">GitHub</a> |
-    <a href="https://www.linkedin.com/in/bamlak-abera-b1a9a8218/">LinkedIn</a>
-  </p>
-  <hr>
+  <header>
+    <h1>Bamlak Abera</h1>
+    <nav>
+      <a href="https://github.com/tejex">GitHub</a> |
+      <a href="https://www.linkedin.com/in/bamlak-abera-b1a9a8218/">LinkedIn</a>
+    </nav>
+  </header>
 
   <h2>About me</h2>
   <p>Hi, I'm Bamlak. I'm a software engineer in Philadelphia.<br>
   I'm from Addis Ababa, Ethiopia, and studied computer science at DePauw University.</p>
 
   <h2 id="experience">Experience</h2>
-  <table border="1" cellpadding="5" cellspacing="0" aria-labelledby="experience">
+  <table aria-labelledby="experience">
     <thead>
-      <tr align="left">
+      <tr>
         <th scope="col">Employer</th>
         <th scope="col">Role</th>
         <th scope="col">Dates</th>
@@ -30,12 +86,12 @@
       <tr>
         <td>City of Philadelphia</td>
         <td>Software Engineer</td>
-        <td>Sep 2026 - present</td>
+        <td>Sep 2026 – present</td>
       </tr>
       <tr>
         <td>Kamsa</td>
         <td>Software Engineer</td>
-        <td>Feb 2025 - Aug 2026</td>
+        <td>Feb 2025 – Aug 2026</td>
       </tr>
       <tr>
         <td>Amazon</td>
@@ -46,9 +102,9 @@
   </table>
 
   <h2 id="projects">Projects</h2>
-  <table border="1" cellpadding="5" cellspacing="0" aria-labelledby="projects">
+  <table aria-labelledby="projects">
     <thead>
-      <tr align="left">
+      <tr>
         <th scope="col">Project</th>
         <th scope="col">Description</th>
       </tr>
@@ -70,9 +126,9 @@
   </table>
 
   <h2 id="skills">Skills</h2>
-  <table border="1" cellpadding="5" cellspacing="0" aria-labelledby="skills">
+  <table aria-labelledby="skills">
     <thead>
-      <tr align="left">
+      <tr>
         <th scope="col">Category</th>
         <th scope="col">Skills</th>
       </tr>
