@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bamlak Abera — Software Engineer</title>
+  <meta name="description" content="Bamlak Abera is a software engineer in Philadelphia. Experience, projects, and technical skills.">
+  <style>
+    body {
+      max-width: 51rem;
+      margin: 0 auto;
+      padding: clamp(2rem, 6vw, 4.5rem) 1.35rem;
+      background: #fdfcf9;
+      color: #393b39;
+      font: 1rem/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    h1, h2, h3, p, dl, dd { margin: 0; }
+
+    h1, h2 {
+      color: #202622;
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: normal;
+      line-height: 1.15;
+      letter-spacing: -0.035em;
+    }
+
+    h1 { font-size: clamp(2.55rem, 6vw, 3.4rem); }
+    h2 { font-size: 1.55rem; }
+    h3, dt { color: #222924; font-size: 1rem; font-weight: 600; }
+
+    a {
+      color: #14614e;
+      text-underline-offset: 0.22em;
+      text-decoration-thickness: 1px;
+    }
+
+    a:hover { color: #092f26; text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    a span { display: inline-block; font: 0.85em Arial, sans-serif; }
+
+    header, .role {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.1rem 1rem;
+    }
+
+    header { align-items: end; padding-bottom: 2rem; row-gap: 1rem; }
+    header p { margin-top: 0.35rem; }
+    nav { display: flex; gap: 1.3rem; }
+
+    section {
+      display: grid;
+      grid-template-columns: 10rem 1fr;
+      gap: 1rem;
+      border-top: 1px solid #d9dcd6;
+      padding: 1.8rem 0;
+    }
+
+    article + article { margin-top: 1.35rem; }
+    article p { margin-top: 0.22rem; }
+    .role span { font-weight: 400; }
+    .dates { color: #636762; font-size: 0.875rem; }
+    dl { display: grid; grid-template-columns: auto 1fr; gap: 0.45rem 1.4rem; }
+
+    @media (max-width: 46rem) {
+      section { grid-template-columns: 1fr; padding: 1.5rem 0; }
+      header { padding-bottom: 1.5rem; }
+    }
+
+    @media (max-width: 34rem) {
+      header, .role { flex-direction: column; align-items: start; }
+      dl { display: block; }
+      dd + dt { margin-top: 0.75rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Bamlak Abera</h1>
+      <p>Software Engineer · Philadelphia, PA</p>
+    </div>
+    <nav aria-label="Profiles">
+      <a href="https://github.com/tejex">GitHub <span aria-hidden="true">↗</span></a>
+      <a href="https://www.linkedin.com/in/bamlak-abera-b1a9a8218/">LinkedIn <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>About me</h2>
+      <p>I’m a software engineer from Addis Ababa, Ethiopia. I studied computer science at DePauw University and now work for the City of Philadelphia. My side projects range from a study app to a trading journal.</p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div>
+        <article>
+          <div class="role">
+            <h3>City of Philadelphia <span>· Software Engineer</span></h3>
+            <div class="dates">Sep 2026 – Present</div>
+          </div>
+          <p>I build search tools that help city staff find public safety records faster.</p>
+        </article>
+        <article>
+          <div class="role">
+            <h3>Kamsa <span>· Software Engineer</span></h3>
+            <div class="dates">Feb 2025 – Aug 2026</div>
+          </div>
+          <p>I sped up compensation dashboards and made it possible to search employee records in plain English.</p>
+        </article>
+        <article>
+          <div class="role">
+            <h3>Amazon <span>· Software Engineer Intern</span></h3>
+            <div class="dates">Summers 2023 &amp; 2024</div>
+          </div>
+          <p>I built an interface for testing language models, then returned the next summer to automate service health checks in Java.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div>
+        <article>
+          <h3><a href="https://github.com/tejex/refactorlab-react-vite">Fixer <span aria-hidden="true">↗</span></a></h3>
+          <p>A desktop app that scans a local codebase and estimates how many tokens a coding agent would need to read it.</p>
+        </article>
+        <article>
+          <h3><a href="https://github.com/tejex/ai-test-engine">Recall.AI <span aria-hidden="true">↗</span></a></h3>
+          <p>A study app that turns class notes and PDFs into practice exams with feedback on each attempt.</p>
+        </article>
+        <article>
+          <h3><a href="https://github.com/tejex/JTrades">JTrades <span aria-hidden="true">↗</span></a></h3>
+          <p>A desktop journal for recording and reviewing day trades.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <dl>
+        <dt>Languages</dt>
+        <dd>TypeScript, JavaScript, Python, Java, SQL, HTML, CSS</dd>
+        <dt>Web development</dt>
+        <dd>React, Next.js, Node.js, Django, FastAPI, Flask</dd>
+        <dt>Data &amp; tools</dt>
+        <dd>PostgreSQL, SQL Server, Git, Docker, AWS</dd>
+      </dl>
+    </section>
+  </main>
+</body>
+</html>
