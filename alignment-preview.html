@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bamlak Abera</title>
+  <style>
+    body {
+      max-width: 56rem;
+      margin: 0 auto;
+      padding: 2rem 1rem;
+      background: #fff5dc;
+      color: #2c2019;
+      font: 18px/1.4 "Times New Roman", Times, serif;
+    }
+
+    h1 { margin: 0; font-size: 2.3em; line-height: 1.1; }
+    h2 { margin: 1.3rem 0 .55rem; font-size: 1.4em; }
+    p { margin: .6rem 0; text-wrap: balance; }
+    a { color: #183e8e; }
+    a:visited { color: #763461; }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: .5rem 1rem;
+      padding-bottom: .8rem;
+      border-bottom: 3px double #916c47;
+    }
+    nav a { margin-inline: .2rem; }
+    nav a:first-child { margin-left: 0; }
+    nav a:last-child { margin-right: 0; }
+
+    table { width: 100%; border-color: #927b5c; font-size: 1rem; }
+    th, td { padding: .5rem .75rem; text-align: left; vertical-align: top; }
+    small { display: block; font-size: .96em; color: #534539; }
+    td:first-child small { font-style: italic; }
+    th:first-child { width: 29%; }
+
+    @media (max-width: 38rem) {
+      body { padding: 1.25rem .55rem; font-size: 17px; }
+      table { font-size: .9375rem; }
+      h1 { font-size: 2em; }
+      th, td { padding: .4rem .3rem; }
+      th:first-child { width: 35%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bamlak Abera</h1>
+    <nav>
+      <a href="https://github.com/tejex">GitHub</a> |
+      <a href="https://www.linkedin.com/in/bamlak-abera-b1a9a8218/">LinkedIn</a>
+    </nav>
+  </header>
+
+  <h2>About me</h2>
+  <p>Hi, I'm Bamlak, a software engineer in Philadelphia. I'm from Addis&nbsp;Ababa, Ethiopia,
+  and studied computer science at DePauw University.
+  Outside of work, I enjoy basketball and working out. I'm also really interested in financial markets,
+  especially stocks and options.</p>
+
+  <h2 id="experience">Experience</h2>
+  <table border="1" aria-labelledby="experience">
+    <thead>
+      <tr>
+        <th scope="col">Employer</th>
+        <th scope="col">Role</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>City of Philadelphia<small>Sep 2026 – present</small></td>
+        <td>Software Engineer<small>I build tools that help city staff find public safety records.</small></td>
+      </tr>
+      <tr>
+        <td>Kamsa<small>Feb 2025 – Aug 2026</small></td>
+        <td>Software Engineer<small>I sped up pay reports and let users search employee records in plain English.</small></td>
+      </tr>
+      <tr>
+        <td>Amazon<small>Summers of 2023 and 2024</small></td>
+        <td>Software Engineer Intern<small>I built a tool for testing language models and automated service health checks.</small></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 id="skills">Skills</h2>
+  <table border="1" aria-labelledby="skills">
+    <thead>
+      <tr>
+        <th scope="col">Category</th>
+        <th scope="col">Skills</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Languages</td>
+        <td>TypeScript, JavaScript, Python, Java, SQL, HTML, CSS</td>
+      </tr>
+      <tr>
+        <td>Web development</td>
+        <td>React, Next.js, Node.js, Django, FastAPI, Flask</td>
+      </tr>
+      <tr>
+        <td>Data and tools</td>
+        <td>PostgreSQL, SQL Server, Git, Docker, AWS</td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>

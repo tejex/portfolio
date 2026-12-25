@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Background preview | Bamlak Abera</title>
+  <style>
+    body {
+      max-width: 56rem;
+      margin: 0 auto;
+      padding: 2rem 1rem;
+      background: #fff5dc;
+      color: #2c2019;
+      font: 18px/1.4 "Times New Roman", Times, serif;
+    }
+
+    h1 { margin: 0; font-size: 2.3em; line-height: 1.1; }
+    h2 { margin: 1.3rem 0 .55rem; font-size: 1.4em; }
+    p { margin: .6rem 0; text-wrap: balance; }
+    a { color: #183e8e; }
+    a:visited { color: #763461; }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: .5rem 1rem;
+      padding-bottom: .8rem;
+      border-bottom: 3px double #916c47;
+    }
+    nav a { margin-inline: .2rem; }
+    nav a:first-child { margin-left: 0; }
+    nav a:last-child { margin-right: 0; }
+
+    .portrait {
+      float: right;
+      width: clamp(6rem, 25vw, 14rem);
+      aspect-ratio: 1;
+      margin: .25rem 0 .75rem clamp(1rem, 3vw, 2rem);
+      border: 1px solid #927b5c;
+      background: #f5e8ca;
+      color: #725b41;
+      display: grid;
+      place-items: center;
+      position: relative;
+    }
+    .portrait::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: url("photo.jpg") center / cover no-repeat;
+    }
+    #experience { clear: both; }
+
+    table { width: 100%; border-color: #927b5c; font-size: 1rem; }
+    th, td { padding: .5rem .75rem; text-align: left; vertical-align: top; }
+    small { display: block; font-size: .96em; color: #534539; }
+    td:first-child small { font-style: italic; }
+    td ul { margin: .25rem 0 0; padding-left: 1.15em; }
+    td li + li { margin-top: .2rem; }
+    th:first-child { width: 29%; }
+
+    .skills { margin: 0; padding-left: 1.15em; font-size: 1rem; }
+    .skills li + li { margin-top: .4rem; }
+
+    @media (max-width: 38rem) {
+      body { padding: 1.25rem .55rem; font-size: 17px; }
+      table, .skills { font-size: .9375rem; }
+      h1 { font-size: 2em; }
+      th, td { padding: .4rem .3rem; }
+      th:first-child { width: 35%; }
+    }
+
+    /* Local comparison controls */
+    .picker { margin: 0 0 1.6rem; padding: .65rem 0 .85rem; min-width: 0; border: 0; border-bottom: 1px solid currentColor; }
+    .picker legend { padding: 0; font-size: 1.1rem; font-weight: bold; }
+    .choices { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: .5rem; }
+    .choices label { display: flex; align-items: center; gap: .45rem; background: var(--sample); color: #2c2019; padding: .45rem; cursor: pointer; border: 1px solid #877e72; font-size: 1rem; }
+    .choices label:has(:checked) { outline: 2px solid currentColor; outline-offset: -4px; }
+    .choices label:has(:focus-visible) { outline: 3px solid #3974cf; outline-offset: 1px; }
+    .choices input { margin: 0; accent-color: #253e5e; }
+    .choices code { display: block; font-size: .78rem; }
+    .choices label.dark { color: #fff; }
+    .picker p { font-size: .9rem; margin: .6rem 0 0; }
+    body:has(#shade6:checked) { color: #f6f0e5; }
+    body:has(#shade6:checked) a { color: #abceff; }
+    body:has(#shade6:checked) a:visited { color: #e6b9df; }
+    body:has(#shade6:checked) small { color: #ddd5c8; }
+    body:has(#shade6:checked) header, body:has(#shade6:checked) table { border-color: #c3ae92; }
+    body:not(:has(#shade7:checked)) .portrait { background-color: rgb(100 85 65 / 7%); color: inherit; }
+    @media (max-width: 22rem) { .choices { grid-template-columns: 1fr 1fr; } .choices label { font-size: .9rem; } }
+    body:has(#shade1:checked) { background-color: #E2EBDD; }
+    body:has(#shade2:checked) { background-color: #DFECF8; }
+    body:has(#shade3:checked) { background-color: #F8F6F0; }
+    body:has(#shade4:checked) { background-color: #F5E2E0; }
+    body:has(#shade5:checked) { background-color: #DEDEDE; }
+    body:has(#shade6:checked) { background-color: #252625; }
+    body:has(#shade7:checked) { background-color: #FFF5DC; }
+  </style>
+</head>
+<body>
+  <fieldset class="picker">
+    <legend>Choose a background to preview</legend>
+    <div class="choices">
+        <label style="--sample: #E2EBDD"><input type="radio" name="color" id="shade1" checked><span>1. Sage<code>#E2EBDD</code></span></label>
+        <label style="--sample: #DFECF8"><input type="radio" name="color" id="shade2"><span>2. Powder blue<code>#DFECF8</code></span></label>
+        <label style="--sample: #F8F6F0"><input type="radio" name="color" id="shade3"><span>3. Warm white<code>#F8F6F0</code></span></label>
+        <label style="--sample: #F5E2E0"><input type="radio" name="color" id="shade4"><span>4. Dusty rose<code>#F5E2E0</code></span></label>
+        <label style="--sample: #DEDEDE"><input type="radio" name="color" id="shade5"><span>5. Classic gray<code>#DEDEDE</code></span></label>
+        <label class="dark" style="--sample: #252625"><input type="radio" name="color" id="shade6"><span>6. Charcoal<code>#252625</code></span></label>
+        <label style="--sample: #FFF5DC"><input type="radio" name="color" id="shade7"><span>Original cream<code>#FFF5DC</code></span></label>
+    </div>
+    <p>Preview only. Your portfolio stays unchanged.</p>
+  </fieldset>
+  <header>
+    <h1>Bamlak Abera</h1>
+    <nav>
+      <a href="https://github.com/tejex">GitHub</a> |
+      <a href="https://www.linkedin.com/in/bamlak-abera-b1a9a8218/">LinkedIn</a>
+    </nav>
+  </header>
+
+  <h2>About me</h2>
+  <!-- Put photo.jpg beside index.html to fill the square. -->
+  <div class="portrait" role="img" aria-label="Bamlak Abera">Photo</div>
+  <p>Hi, I'm Bamlak. I'm a software engineer from Addis&nbsp;Ababa, Ethiopia, now based in Philadelphia.
+  I graduated from DePauw University in December 2024 with a bachelor's degree in computer science.</p>
+
+  <p>In my spare time, I like to follow financial markets, especially stocks and options.
+  I spend time learning about AI and keeping up with the latest developments in the field.</p>
+
+  <p>When I'm not working or keeping up with the latest in tech, I like to stay active by playing basketball and working out.
+  I track all my workouts on my <a href="https://hevy.com/user/teju_5">Hevy</a> profile, would love it if you checked it out!</p>
+
+  <h2 id="experience">Experience</h2>
+  <table border="1" aria-labelledby="experience">
+    <thead>
+      <tr>
+        <th scope="col">Employer</th>
+        <th scope="col">Role</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+          City of Philadelphia
+          <small>Sep 2026 – present</small>
+          <small>Philadelphia, PA</small>
+        </td>
+        <td>
+          <strong>Software Engineer</strong>
+          <ul>
+            <li>Designed and built a public safety records platform that cut lookup time by 60%.</li>
+            <li>Combined keyword and vector search to improve retrieval precision by 25% across 100 benchmark queries.</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          Kamsa
+          <small>Feb 2025 – Aug 2026</small>
+          <small>Philadelphia, PA</small>
+        </td>
+        <td>
+          <strong>Software Engineer</strong>
+          <ul>
+            <li>Switched to structured filters validated in TypeScript, cutting response times for natural language queries by 17%.</li>
+            <li>Reduced query time for compensation reports from 700 ms to 400 ms by optimizing Django joins and prefetching related data.</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          Amazon
+          <small>May 2024 – Aug 2024</small>
+          <small>Sunnyvale, CA</small>
+        </td>
+        <td>
+          <strong>Software Development Engineer Intern</strong>
+          <ul>
+            <li>Built a Java service that automated health checks and cut on-call diagnosis time by 75%.</li>
+            <li>Designed lock-free error tracking that prevented race conditions in tests with 100,000 to 300,000 simulated requests.</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          Amazon
+          <small>Jun 2023 – Aug 2023</small>
+          <small>Bellevue, WA</small>
+        </td>
+        <td>
+          <strong>Software Development Engineer Intern</strong>
+          <ul>
+            <li>Built a React and TypeScript interface for switching language models and adjusting settings such as temperature and output length.</li>
+            <li>Cut build and load times by 90% using caching, lazy loading, and frontend optimizations.</li>
+          </ul>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 id="skills">Skills</h2>
+  <ul class="skills" aria-labelledby="skills">
+    <li><strong>Languages</strong> – Java, TypeScript, JavaScript, Python, SQL, HTML, CSS</li>
+    <li><strong>Frameworks &amp; libraries</strong> – React, Next.js, Node.js, Django, FastAPI, Flask, Django REST Framework, Redux</li>
+    <li><strong>Databases &amp; tools</strong> – Microsoft SQL Server, PostgreSQL, Git, Docker, AWS, GitHub Copilot</li>
+  </ul>
+</body>
+</html>
